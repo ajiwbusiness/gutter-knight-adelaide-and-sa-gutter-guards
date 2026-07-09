@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gutter-knight-adelaide-and-sa-gutter-guards-adelaide.pages.dev/sitemap.xml
